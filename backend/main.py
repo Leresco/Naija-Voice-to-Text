@@ -6,8 +6,6 @@ import requests
 from fastapi import FastAPI, File, Form, Header, HTTPException, UploadFile
 from fastapi.responses import JSONResponse
 
-app = FastAPI(title="Naija Voice to Text API", version="0.1.0")
-
 SUNBIRD_URL = "https://api.sunbird.ai/tasks/audio/transcriptions"
 MAX_AUDIO_BYTES = 25 * 1024 * 1024
 
