@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: naija-voice-to-text-api
+    runtime: docker
+    rootDir: backend
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: SUNBIRD_API_TOKEN
+        sync: false
+      - key: APP_API_KEY
+        sync: false
